@@ -32,7 +32,7 @@ This requires knowledge of how to use git and GitHub.
 12. Commit and push your changes. ```git commit -a -m "MESSAGE" && git push origin BRANCH_NAME```
 13. Go back to GitHub and click on the ***Pull requests** tab.
 14. Open a **New pull request** with the base branch as ```main``` and the compare branch as ```BRANCH_NAME```, and click **Create pull request**.
-15. With the pull request created go back to the *Actions** tab and wait for the crate to be built.
+15. With the pull request created go back to the **Actions** tab and wait for the crate to be built.
    - If the crate fails to build, fix it by adding the failed targets to unsupported or change the flags.
 16. With your crate built, go ahead and merge your pull request and you can safely delete the branch you created.
 17. The action to build the crate should now run and put it under the tag/release CRATE-VERSION.

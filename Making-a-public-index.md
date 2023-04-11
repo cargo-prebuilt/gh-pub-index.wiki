@@ -12,4 +12,4 @@
 7. Create a **New repository secret** called ```WORKFLOW_TOKEN```, paste in your token from step 5 and click add.
 8. Click on the **Actions** tab and make sure they can run.
 
-[Now you are ready to add crates to your index.]()
+[Now you are ready to add crates to your index.](https://github.com/cargo-prebuilt/gh-pub-index/wiki/Adding-a-crate)

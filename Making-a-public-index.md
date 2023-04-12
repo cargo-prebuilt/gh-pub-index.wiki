@@ -1,5 +1,5 @@
 1. Click on **Use as template** [here](https://github.com/cargo-prebuilt/gh-pub-index), then **Create a new repository**.
-2. Give it a name, set it as public, and make sure to click **Include all branches**.
+2. Give it a name, set it as public, and make sure to check **Include all branches**.
 3. Once it done generating, click on **Create a new release** under Releases.
 4. For **Choose a tag** use ```stable-index```, create it if needed. Give it a title if you want, then publish the release.
 5. Generate a token: (This is needed because the **Check for updates** workflow creates and pushes other workflows)

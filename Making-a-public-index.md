@@ -12,6 +12,8 @@
    - Generate the token and keep it handy.
 6. Click on the **Settings** tab then go to **Secrets and variables** -> **Actions**.
 7. Create a **New repository secret** called ```WORKFLOW_TOKEN```, paste in your token from step 5 and click add.
-8. Click on the **Actions** tab and make sure they can run.
+8. Add a minisign private key called ```MINISIGN_SIGNING_KEY```, or remove the step named ```Sign info.json and hashes.json``` in ```stable.template.yml```.
+   - Make sure to put your minisign public key somewhere so people can verify archives from your index.
+9. Click on the **Actions** tab and make sure they can run.
 
 [Now you are ready to add crates to your index.](https://github.com/cargo-prebuilt/gh-pub-index/wiki/Adding-a-crate)
